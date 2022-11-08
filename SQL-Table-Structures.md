@@ -1,0 +1,23 @@
+# **There are totally 7 tables used:**
+---
+## 1.Table for Employee data
+![Image Link](https://github.com/OJASisLive/Bank-Management-System-Python-SQL/blob/main/photos/employees.png)
+---
+## 2.Table for Employee login passwords
+![Image Link](https://github.com/OJASisLive/Bank-Management-System-Python-SQL/blob/main/photos/empass.png)
+---
+## 3.Table for Client's biodata with password
+![Image Link](https://github.com/OJASisLive/Bank-Management-System-Python-SQL/blob/main/photos/Clients.png)
+---
+## 4.Table for Savings account details
+![Image Link](https://github.com/OJASisLive/Bank-Management-System-Python-SQL/blob/main/photos/savings.png)
+---
+## 5.Table for current account details
+![Image Link](https://github.com/OJASisLive/Bank-Management-System-Python-SQL/blob/main/photos/Current.png)
+---
+## 6.Table for overdraft details
+![Image Link](https://github.com/OJASisLive/Bank-Management-System-Python-SQL/blob/main/photos/overdraft.png)
+---
+## 7.Table for loan details
+![Image Link](https://github.com/OJASisLive/Bank-Management-System-Python-SQL/blob/main/photos/loan.png)
+---
