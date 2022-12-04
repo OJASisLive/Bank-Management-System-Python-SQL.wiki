@@ -1,0 +1,2 @@
+# For my school submission:
+Click on [DOCUMENTATION](https://docs.google.com/document/d/1gdh72Hy6ydI1ovmGuUoJxyKJ-1gPxkTy/edit?usp=sharing&ouid=117352964429222597078&rtpof=true&sd=true) to see the whole documentation of this project.
