@@ -13,7 +13,7 @@
 ![Image Link](https://raw.githubusercontent.com/OJASisLive/Bank-Management-System-Python-SQL/blob/main/photos/savings.png)
 ---
 ## 5.Table for current account details
-![Image Link](https://raw.githubusercontent.com/Bank-Management-System-Python-SQL/blob/main/photos/Current.png)
+![Image Link](https://raw.githubusercontent.com/OJASisLive/Bank-Management-System-Python-SQL/main/photos/Current.png)
 ---
 ## 6.Table for overdraft details
 ![Image Link](https://raw.githubusercontent.com/Bank-Management-System-Python-SQL/blob/main/photos/overdraft.png)
