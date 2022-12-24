@@ -7,17 +7,17 @@
 ![Image Link](https://raw.githubusercontent.com/OJASisLive/Bank-Management-System-Python-SQL/main/photos/empass.png)
 ---
 ## 3.Table for Client's biodata with password
-![Image Link](https://raw.githubusercontent.com/OJASisLive/Bank-Management-System-Python-SQL/blob/main/photos/Clients.png)
+![Image Link](https://raw.githubusercontent.com/OJASisLive/Bank-Management-System-Python-SQL/main/photos/Clients.png)
 ---
 ## 4.Table for Savings account details
-![Image Link](https://raw.githubusercontent.com/OJASisLive/Bank-Management-System-Python-SQL/blob/main/photos/savings.png)
+![Image Link](https://raw.githubusercontent.com/OJASisLive/Bank-Management-System-Python-SQL/main/photos/savings.png)
 ---
 ## 5.Table for current account details
 ![Image Link](https://raw.githubusercontent.com/OJASisLive/Bank-Management-System-Python-SQL/main/photos/Current.png)
 ---
 ## 6.Table for overdraft details
-![Image Link](https://raw.githubusercontent.com/Bank-Management-System-Python-SQL/blob/main/photos/overdraft.png)
+![Image Link](https://raw.githubusercontent.com/OJASisLive/Bank-Management-System-Python-SQL/main/photos/overdraft.png)
 ---
 ## 7.Table for loan details
-![Image Link](https://raw.githubusercontent.com/Bank-Management-System-Python-SQL/blob/main/photos/loan.png)
+![Image Link](https://raw.githubusercontent.com/OJASisLive/Bank-Management-System-Python-SQL/main/photos/loan.png)
 ---
