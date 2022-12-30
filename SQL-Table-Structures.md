@@ -1,4 +1,4 @@
-# **There are totally 7 tables used:**
+# **There are totally 8 tables used:**
 ---
 ## 1.Table for Employee data
 ![Image Link](https://raw.githubusercontent.com/OJASisLive/Bank-Management-System-Python-SQL/main/photos/employees.png)
