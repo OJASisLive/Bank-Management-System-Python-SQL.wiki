@@ -21,3 +21,6 @@
 ## 7.Table for loan details
 ![Image Link](https://raw.githubusercontent.com/OJASisLive/Bank-Management-System-Python-SQL/main/photos/loan.png)
 ---
+## 8.Table cash_in_hand representing hard cash
+![Image Link](https://raw.githubusercontent.com/OJASisLive/Bank-Management-System-Python-SQL/shorten-the-code/photos/cash_in_hand.png)
+---
